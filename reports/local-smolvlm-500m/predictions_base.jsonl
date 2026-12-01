@@ -1,0 +1,50 @@
+{"index": 0, "query": "Which party is least likely to approve NSA surveillance?", "target": "Independent", "pred": "Independent.", "correct": true, "human_or_machine": 0}
+{"index": 1, "query": "What is the estimated number of passengers traveling to and from the U.S. in 2019?", "target": "252", "pred": "223.", "correct": false, "human_or_machine": 1}
+{"index": 2, "query": "What the difference in value between Papua New Guinea and Luxembourg?", "target": "0.08", "pred": "0.6.", "correct": false, "human_or_machine": 0}
+{"index": 3, "query": "What percentage of North America's GDP did B2C e-commerce account for in 2013?", "target": "1.14", "pred": "11.8.", "correct": false, "human_or_machine": 1}
+{"index": 4, "query": "How much revenue did Pinterest generate in the fourth quarter of 2020?", "target": "706", "pred": "761.", "correct": false, "human_or_machine": 1}
+{"index": 5, "query": "What was the highest number of Saab cars sold in Sweden in 2008?", "target": "19871", "pred": "1997.", "correct": false, "human_or_machine": 1}
+{"index": 6, "query": "What is the different between the highest unemployment rate and the lowest?", "target": "10.53", "pred": "10.3.", "correct": true, "human_or_machine": 0}
+{"index": 7, "query": "What was Antony's market value?", "target": "18", "pred": "2.1.", "correct": false, "human_or_machine": 1}
+{"index": 8, "query": "Which province had the highest relative incidence of the coronavirus?", "target": "Autonomous Province of Bolzano", "pred": "Lombay.", "correct": false, "human_or_machine": 1}
+{"index": 9, "query": "Which of the follow countries recorded the higher death rates due to air pollution over the years, Zambia or New Zealand?", "target": "Zambia", "pred": "Zambia.", "correct": true, "human_or_machine": 0}
+{"index": 10, "query": "How many international mDAU users were there in the last quarter of 2021?", "target": "162", "pred": "110.14.", "correct": false, "human_or_machine": 1}
+{"index": 11, "query": "How many hospital transactions were completed in 2007?", "target": "58", "pred": "56.", "correct": true, "human_or_machine": 1}
+{"index": 12, "query": "What is the difference between the total number of male and female across all age groups?", "target": "2.72", "pred": "63.5.", "correct": false, "human_or_machine": 0}
+{"index": 13, "query": "What country came in last on the LGBT friendliness scale?", "target": "Paraguay", "pred": "Uruguay.", "correct": false, "human_or_machine": 1}
+{"index": 14, "query": "What was Germany's advertising revenues in 2020?", "target": "3922", "pred": "3922.", "correct": true, "human_or_machine": 1}
+{"index": 15, "query": "Is the median value of all the bars greater than the average of leftmost and rightmost bars?", "target": "Yes", "pred": "Yes.", "correct": true, "human_or_machine": 0}
+{"index": 16, "query": "What was the value of the gamification market in US dollars in 2016?", "target": "4.91", "pred": "4.9 billion.", "correct": false, "human_or_machine": 1}
+{"index": 17, "query": "When does the expenditure per student in Jamaica have the greatest increase?", "target": "2005", "pred": "2008.", "correct": true, "human_or_machine": 0}
+{"index": 18, "query": "What was the average ticket price in the 2006/07 season?", "target": "54.62", "pred": "64.2.", "correct": false, "human_or_machine": 1}
+{"index": 19, "query": "How many yuan did Ming Yang generate in 2010?", "target": "5515.82", "pred": "124.8.", "correct": false, "human_or_machine": 1}
+{"index": 20, "query": "Who is the career touchdown leader of the Pittsburgh Steelers?", "target": "Franco Harris", "pred": "Franco Harris.", "correct": true, "human_or_machine": 1}
+{"index": 21, "query": "What was the sales volume of sparkling wine in 2019?", "target": "910987", "pred": "712.6.", "correct": false, "human_or_machine": 1}
+{"index": 22, "query": "What was New Zealand's total soft brown coal reserves in 2018?", "target": "6750", "pred": "1.12.", "correct": false, "human_or_machine": 1}
+{"index": 23, "query": "What's the percentage of employees that never have stress?", "target": "37", "pred": "64.", "correct": false, "human_or_machine": 0}
+{"index": 24, "query": "What was the highest expenditure on foreign military aid in 2009/10?", "target": "3781", "pred": "3.72.", "correct": false, "human_or_machine": 1}
+{"index": 25, "query": "What was the monthly chained consumer price index of all urban consumers in the United States in May 2021?", "target": "151.25", "pred": "151.2.", "correct": true, "human_or_machine": 1}
+{"index": 26, "query": "In which year was the Market size in infrastructure and commercial property the least?", "target": "2014", "pred": "2015.", "correct": true, "human_or_machine": 0}
+{"index": 27, "query": "How many homicides were there in the UK in 2019/20?", "target": "809", "pred": "1,215.", "correct": false, "human_or_machine": 1}
+{"index": 28, "query": "What is the least difference between light blue bar and dark blue bar?", "target": "4", "pred": "22.", "correct": false, "human_or_machine": 0}
+{"index": 29, "query": "How many bars in the chart is above 750000 mark?", "target": "7", "pred": "10.", "correct": false, "human_or_machine": 0}
+{"index": 30, "query": "What is the value of boys??", "target": "56.6", "pred": "48.", "correct": false, "human_or_machine": 0}
+{"index": 31, "query": "What age group shows the highest percent who says US efforts usually make world problems worse?", "target": "Ages 18-29", "pred": "65 and older.", "correct": false, "human_or_machine": 0}
+{"index": 32, "query": "What was BlackRock Investment Management (UK) Limited's total assets in retail and institutional funds in July 2019?", "target": "76.6", "pred": "76.6.", "correct": true, "human_or_machine": 1}
+{"index": 33, "query": "What was the CPI of meat as of August 2020?", "target": "100.6", "pred": "101.1.", "correct": true, "human_or_machine": 1}
+{"index": 34, "query": "What is the highest value in black line chart ?", "target": "28.3", "pred": "31.", "correct": false, "human_or_machine": 0}
+{"index": 35, "query": "What was the population of the world in 2019?", "target": "7.71", "pred": "7.8322.", "correct": true, "human_or_machine": 1}
+{"index": 36, "query": "What was the value of domestic chemical sales in the Asia-Pacific region in dollars in 2019?", "target": "2057.6", "pred": "2.07.", "correct": false, "human_or_machine": 1}
+{"index": 37, "query": "How many cases did Lombardy have?", "target": "841961", "pred": "410.77.", "correct": false, "human_or_machine": 1}
+{"index": 38, "query": "What percentage of full-time male workers were absent from work in September 2018?", "target": "1.6", "pred": "4.", "correct": false, "human_or_machine": 1}
+{"index": 39, "query": "What is the difference in the value of High blood sugar and High Blood pressure?", "target": "203", "pred": "10.", "correct": false, "human_or_machine": 0}
+{"index": 40, "query": "How many color bars are shown in the graph?", "target": "5", "pred": "5.", "correct": true, "human_or_machine": 0}
+{"index": 41, "query": "What was the global production of fresh fruit in 2000?", "target": "576.65", "pred": "735.4.", "correct": false, "human_or_machine": 1}
+{"index": 42, "query": "What percentage of freelance workers are not white.", "target": "37", "pred": "33.", "correct": false, "human_or_machine": 0}
+{"index": 43, "query": "What's the average of last three values in green graph (round to one decimal)?", "target": "28.6", "pred": "27.", "correct": false, "human_or_machine": 0}
+{"index": 44, "query": "Is the starting value of China in the graph greater than 40%?", "target": "Yes", "pred": "Yes.", "correct": true, "human_or_machine": 0}
+{"index": 45, "query": "What was the number of arrests in 1990?", "target": "14005615", "pred": "10,692.", "correct": false, "human_or_machine": 1}
+{"index": 46, "query": "In which year the difference between Bad and Good graph is minimum?", "target": "2019", "pred": "2020.", "correct": true, "human_or_machine": 0}
+{"index": 47, "query": "How many cars did Honda sell in Turkey in 2019?", "target": "20354", "pred": "28.", "correct": false, "human_or_machine": 1}
+{"index": 48, "query": "How much did Taylor Swift earn in US dollars in 2019?", "target": "185", "pred": "139.", "correct": false, "human_or_machine": 1}
+{"index": 49, "query": "What percentage was the travel and tourism industry's contribution to the gross domestic product forecast to increase by in 2028?", "target": "2.6", "pred": "2.6.", "correct": true, "human_or_machine": 1}

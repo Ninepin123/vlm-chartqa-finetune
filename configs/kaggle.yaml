@@ -1,0 +1,43 @@
+# Scale-up on a Kaggle/Colab T4 16 GB (Qwen2-VL-2B in 4-bit, no bf16 -> fp16).
+run_name: kaggle-qwen2-vl-2b
+seed: 42
+report_to: none
+
+model:
+  name: Qwen/Qwen2-VL-2B-Instruct
+  image_longest_edge: null
+  do_image_splitting: false
+  min_pixels: 200704      # 256 * 28 * 28
+  max_pixels: 501760      # 640 * 28 * 28
+  load_in_4bit: true
+  dtype: auto
+
+data:
+  dataset_name: HuggingFaceM4/ChartQA
+  n_train: 20000
+  n_val: 200
+  n_test: 2500
+
+train:
+  num_train_epochs: 1
+  max_steps: null
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 1.0e-4
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  gradient_checkpointing: true
+  logging_steps: 10
+  eval_steps: 100
+  save_strategy: "no"
+  dataloader_num_workers: 0
+  max_length: 1024
+
+eval:
+  per_device_eval_batch_size: 16
+  max_new_tokens: 16

@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chartqa-vlm"
+version = "0.1.0"
+description = "LoRA fine-tuning of small vision-language models for ChartQA question answering"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ninepin123" }]
+requires-python = ">=3.10"
+keywords = ["vision-language-model", "lora", "peft", "chartqa", "fine-tuning"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.2",
+  "torchvision",
+  "transformers>=4.49",
+  "accelerate>=0.34",
+  "peft>=0.12",
+  "bitsandbytes>=0.43",
+  "datasets>=2.20",
+  "pillow>=10.0",
+  "pyyaml>=6.0",
+  "numpy",
+  "pandas",
+  "matplotlib>=3.8",
+  "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+app = ["gradio>=4.0"]
+
+[project.urls]
+Repository = "https://github.com/Ninepin123/vlm-chartqa-finetune"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests", "app"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]

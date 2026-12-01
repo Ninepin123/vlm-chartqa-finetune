@@ -1,0 +1,35 @@
+{
+  "run_name": "local-smolvlm-500m",
+  "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "adapter_dir": "outputs\\local-smolvlm-500m\\adapter",
+  "runtime_seconds": 3708.3,
+  "peak_gpu_memory_gib": 2.273,
+  "trainable_parameters": 8683520,
+  "trainable_parameters_pct": 1.6823,
+  "total_parameters": 516165824,
+  "lora_target_modules": 224,
+  "global_step": 500,
+  "hyperparameters": {
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "learning_rate": 0.0001,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.03,
+    "num_train_epochs": 1,
+    "max_steps": null,
+    "per_device_train_batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "max_length": 1024,
+    "gradient_checkpointing": true,
+    "load_in_4bit": false,
+    "image_longest_edge": 512,
+    "min_pixels": null,
+    "max_pixels": null
+  },
+  "data": {
+    "n_train": 8000,
+    "n_val": 200
+  },
+  "seed": 42
+}

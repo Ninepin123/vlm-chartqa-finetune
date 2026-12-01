@@ -1,0 +1,30 @@
+# Large artifacts (checkpoints, adapters, caches, full predictions)
+outputs/
+data/
+
+# Experiment tracking
+wandb/
+runs/
+lightning_logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# smoke-test reports are throwaway
+reports/smoke/

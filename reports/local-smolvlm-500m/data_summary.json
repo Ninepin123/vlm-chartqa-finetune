@@ -1,0 +1,19 @@
+{
+  "splits": {
+    "train": {
+      "n": 8000,
+      "n_human": 2066,
+      "n_augmented": 5934
+    },
+    "val": {
+      "n": 200,
+      "n_human": 102,
+      "n_augmented": 98
+    },
+    "test": {
+      "n": 1000,
+      "n_human": 496,
+      "n_augmented": 504
+    }
+  }
+}

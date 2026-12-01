@@ -1,0 +1,17 @@
+{
+  "n": 1000,
+  "relaxed_accuracy": 0.35,
+  "human": {
+    "n": 496,
+    "relaxed_accuracy": 0.3064516129032258
+  },
+  "augmented": {
+    "n": 504,
+    "relaxed_accuracy": 0.39285714285714285
+  },
+  "run_name": "local-smolvlm-500m",
+  "variant": "base",
+  "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+  "adapter": null,
+  "split": "test"
+}
